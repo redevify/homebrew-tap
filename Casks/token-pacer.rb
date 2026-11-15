@@ -1,6 +1,6 @@
 cask "token-pacer" do
-  version "1.4.1"
-  sha256 "78f3d04fe7ff7f89b7c5526a3d4ec68d11552c8d5747bf491591b15940902796"
+  version "1.4.2"
+  sha256 "f9e94bf7a4b016ab5ccbfb9ce4ff502ff4135ff56c4d57576737619fb7bd1268"
 
   url "https://github.com/huyyb/token-pacer/releases/download/v#{version}/TokenPacer-#{version}.dmg"
   name "Token Pacer"
