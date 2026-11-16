@@ -1,8 +1,8 @@
 cask "duotyping" do
-  version "1.5.0"
-  sha256 "b740e30c0acad31f0fd871bf757386666d5d3bd3cd5872ec9743b95bf436929f"
+  version "1.6.0"
+  sha256 "9ea3a74ae9f38df0283cf483a2e799637a5f3c67cff5b3e4203603f19e610ce5"
 
-  url "https://download.duotyping.com/v#{version}/b740e30c0aca/duotyping-#{version}.dmg"
+  url "https://download.duotyping.com/v#{version}/9ea3a74ae9f3/duotyping-#{version}.dmg"
   name "DuoTyping"
   desc "Writing assistant that checks grammar and tone in any app"
   homepage "https://duotyping.com/"
