@@ -1,10 +1,10 @@
 cask "duotyping" do
-  version "1.6.0"
-  sha256 "9ea3a74ae9f38df0283cf483a2e799637a5f3c67cff5b3e4203603f19e610ce5"
+  version "1.7.0"
+  sha256 "cf738cd9908621c6f9313cebb80e3944b5f19b021d443d910d21e6ed2b9afdc3"
 
-  url "https://download.duotyping.com/v#{version}/9ea3a74ae9f3/duotyping-#{version}.dmg"
+  url "https://download.duotyping.com/v#{version}/cf738cd99086/duotyping-#{version}.dmg"
   name "DuoTyping"
-  desc "Writing assistant that checks grammar and tone in any app"
+  desc "Your AI writing companion"
   homepage "https://duotyping.com/"
 
   livecheck do
