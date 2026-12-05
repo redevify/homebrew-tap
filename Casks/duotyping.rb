@@ -1,8 +1,8 @@
 cask "duotyping" do
-  version "1.10.0"
-  sha256 "55af837bb0b50724998e57ce04bc99f7ba0e17785d7df2ee8d6a37a5c28b65e2"
+  version "1.11.0"
+  sha256 "9ea9c674b6f5f289bfa8eedf54944a8e19d524e60f8ff5bda3609cea9dbe025b"
 
-  url "https://download.duotyping.com/v#{version}/55af837bb0b5/duotyping-#{version}.dmg"
+  url "https://download.duotyping.com/v#{version}/9ea9c674b6f5/duotyping-#{version}.dmg"
   name "DuoTyping"
   desc "Your AI writing companion"
   homepage "https://duotyping.com/"
